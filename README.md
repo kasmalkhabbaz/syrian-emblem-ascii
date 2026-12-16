@@ -6,6 +6,8 @@ slow breathing pulse with a periodic light sweep.
 
 Rendered in real time with **NumPy** and **Tkinter** (no other dependencies).
 
+![Syrian Emblem ASCII animation](assets/syrian_emblem.gif)
+
 ## Requirements
 
 - Python 3.9+ (with Tkinter, bundled in standard installers)
@@ -36,6 +38,16 @@ python src/syrian_emblem_ascii.py
 | 5.4 - 6.6 | The three stars ignite one by one |
 | 9.3+ | Settle: breathing pulse, light sweep, shooting sparks |
 
+## Regenerating the GIF
+
+The preview is rendered offscreen (no window needed) with Pillow:
+
+```bash
+pip install pillow
+python tools/render_gif.py --seconds 13 --fps 10 --font-size 10 --colors 48
+```n
 ## License
 
 Released under the [MIT License](LICENSE).
+
+
