@@ -8,6 +8,14 @@ Rendered in real time with **NumPy** and **Tkinter** (no other dependencies).
 
 ![Syrian Emblem ASCII animation](assets/syrian_emblem.gif)
 
+## Download
+
+Just want the script? Grab the single file from the [latest release](https://github.com/kasmalkhabbaz/syrian-emblem-ascii/releases/latest/download/syrian_emblem_ascii.py), then:
+
+```bash
+pip install numpy
+python syrian_emblem_ascii.py
+```n
 ## Requirements
 
 - Python 3.9+ (with Tkinter, bundled in standard installers)
@@ -49,6 +57,7 @@ python tools/render_gif.py --seconds 12 --fps 8 --font-size 9 --colors 24 --rows
 ## License
 
 Released under the [MIT License](LICENSE).
+
 
 
 
