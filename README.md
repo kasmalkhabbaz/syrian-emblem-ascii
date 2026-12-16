@@ -44,10 +44,11 @@ The preview is rendered offscreen (no window needed) with Pillow:
 
 ```bash
 pip install pillow
-python tools/render_gif.py --seconds 13 --fps 10 --font-size 10 --colors 48
+python tools/render_gif.py --seconds 12 --fps 8 --font-size 9 --colors 24 --rows 36
 ```n
 ## License
 
 Released under the [MIT License](LICENSE).
+
 
 
